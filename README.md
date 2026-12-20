@@ -1,34 +1,74 @@
 # 🚩 CTF Writeups
 
-Selamat datang!
-
-Repository ini berisi kumpulan writeup dari berbagai kompetisi Capture The Flag (CTF) yang saya ikuti sebagai dokumentasi pembelajaran dan media berbagi pengetahuan.
+Kumpulan writeup **Capture The Flag (CTF)** dari berbagai platform dan kompetisi, ditulis dalam Bahasa Indonesia sebagai dokumentasi pembelajaran dan media berbagi pengetahuan.
 
 ## 👤 Penulis
 
-**Fachri Ahsani (Klorridaa)**
+**Fachri Ahsani** ([@klorridaa](https://github.com/klorridaa))
 
-## Kategori
+## 📂 Struktur Repository
 
-- 🌐 Web Exploitation
-- 🔍 Reverse Engineering
-- 🔐 Cryptography
-- ⚙️ Binary Exploitation (Pwn)
-- 📂 Forensics
-- 🧩 Miscellaneous
+Setiap writeup disimpan di folder challenge-nya sendiri agar rapi, mudah dinavigasi, dan tidak mencampur aset antar-challenge.
 
-## Struktur Repository
-
+```text
+CTF-Writeups/
+├── README.md                     # Halaman utama & daftar writeup
+├── TEMPLATE.md                   # Template penulisan writeup
+├── <Platform>/                   # picoCTF, HackTheBox, TryHackMe, PortSwigger, ...
+│   └── <Tahun/Track>/            # 2026, Jr-Penetration-Tester, ...
+│       └── <kategori>/           # web-exploitation, general-skills, ...
+│           └── <nama-challenge>/
+│               ├── README.md     # Isi writeup
+│               └── assets/       # Screenshot & file pendukung
+└── picoCTF/
+    └── 2026/
+        └── general-skills/
+            └── ping-cmd/
+                ├── README.md
+                └── assets/
+                    └── challenge.png
 ```
-2026/
-├── PicoCTF/
-├── PearlCTF/
-├── HackToday/
-└── C2C/
 
-2027/
-```
+### Konvensi Penamaan
 
-## Catatan
+| Bagian | Format | Contoh |
+| --- | --- | --- |
+| Platform | Nama resmi platform | `picoCTF`, `HackTheBox`, `TryHackMe` |
+| Tahun/Track | Tahun kompetisi atau nama learning path | `2026`, `Jr-Penetration-Tester` |
+| Kategori | Huruf kecil, dipisah tanda hubung | `web-exploitation`, `general-skills` |
+| Challenge | Slug huruf kecil, dipisah tanda hubung | `ping-cmd`, `sql-injection` |
+| Assets | Folder `assets/`, nama file deskriptif | `challenge.png`, `burp-sqli.png` |
 
-Semua writeup dipublikasikan setelah kompetisi berakhir atau sesuai dengan ketentuan penyelenggara. Tujuan repository ini adalah sebagai dokumentasi pembelajaran dan referensi bagi komunitas keamanan siber.
+## 🗂️ Kategori
+
+| Ikon | Kategori | Slug |
+| --- | --- | --- |
+| 🌐 | Web Exploitation | `web-exploitation` |
+| 🔍 | Reverse Engineering | `reverse-engineering` |
+| 🔐 | Cryptography | `cryptography` |
+| ⚙️ | Binary Exploitation (Pwn) | `binary-exploitation` |
+| 📂 | Forensics | `forensics` |
+| 🧩 | Miscellaneous | `misc` |
+| 🎯 | General Skills | `general-skills` |
+
+> Kategori mengikuti label resmi platform/kompetisi. Jika platform memakai kategori lain (misalnya OSINT, Steganography, atau Mobile), gunakan slug huruf kecil yang sesuai.
+
+## 📝 Daftar Writeup
+
+| Platform | Event / Tahun | Kategori | Challenge | Kesulitan | Status |
+| --- | --- | --- | --- | --- | --- |
+| picoCTF | 2026 | General Skills | [ping-cmd](picoCTF/2026/general-skills/ping-cmd/README.md) | Easy | 🚧 Draft |
+
+## 🧩 Template Writeup
+
+Gunakan [`TEMPLATE.md`](TEMPLATE.md) sebagai kerangka standar penulisan:
+
+1. Salin `TEMPLATE.md` ke `README.md` di folder challenge baru.
+2. Isi seluruh bagian: deskripsi, analisis, langkah penyelesaian, flag, dan kesimpulan.
+3. Simpan screenshot/file pendukung di folder `assets/` challenge tersebut.
+4. Perbarui tabel **Daftar Writeup** di README ini.
+
+## ⚠️ Catatan
+
+- Semua writeup dipublikasikan setelah kompetisi berakhir atau sesuai dengan ketentuan penyelenggara.
+- Konten di repository ini dibuat untuk tujuan edukasi dan referensi belajar keamanan siber.

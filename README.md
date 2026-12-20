@@ -58,6 +58,8 @@ CTF-Writeups/
 | Platform | Event / Tahun | Kategori | Challenge | Kesulitan | Status |
 | --- | --- | --- | --- | --- | --- |
 | CyLab Academy | picoMini by CMU-Africa | Forensics | [Riddle Registry](CyLab-Academy/picoMini-by-CMU-Africa/forensics/riddle-registry/README.md) | Easy | ✅ Solved |
+| CyLab Academy | picoMini by CMU-Africa | Forensics | [Flag in Flame](CyLab-Academy/picoMini-by-CMU-Africa/forensics/flag-in-flame/README.md) | Easy | ✅ Solved |
+| CyLab Academy | picoMini by CMU-Africa | Forensics | [Corrupted file](CyLab-Academy/picoMini-by-CMU-Africa/forensics/corrupted-file/README.md) | Easy | ✅ Solved |
 | picoCTF | 2026 | Web Exploitation | [No FA](picoCTF/2026/web-exploitation/no-fa/README.md) | Medium | ✅ Solved |
 | picoCTF | 2026 | General Skills | [MultiCode](picoCTF/2026/general-skills/multicode/README.md) | Easy | ✅ Solved |
 | picoCTF | 2026 | General Skills | [Password Profiler](picoCTF/2026/general-skills/password-profiler/README.md) | Easy | ✅ Solved |
@@ -65,6 +67,10 @@ CTF-Writeups/
 | picoCTF | 2026 | Forensics | [Forensics Git 0](picoCTF/2026/forensics/git-0/README.md) | Medium | ✅ Solved |
 | picoCTF | 2026 | Forensics | [DISKO 4](picoCTF/2026/forensics/disko-4/README.md) | Medium | ✅ Solved |
 | picoCTF | 2026 | Reverse Engineering | [Autorev 1](picoCTF/2026/reverse-engineering/autorev-1/README.md) | Medium | ✅ Solved |
+| picoCTF | 2025 | Forensics | [RED](picoCTF/2025/forensics/red/README.md) | Easy | ✅ Solved |
+| picoCTF | 2025 | General Skills | [FANTASY CTF](picoCTF/2025/general-skills/fantasy-ctf/README.md) | Easy | ✅ Solved |
+| picoCTF | 2024 | Forensics | [Verify](picoCTF/2024/forensics/verify/README.md) | Easy | ✅ Solved |
+| picoCTF | 2024 | Forensics | [Scan Surprise](picoCTF/2024/forensics/scan-surprise/README.md) | Easy | ✅ Solved |
 | picoCTF | 2026 | General Skills | [ping-cmd](picoCTF/2026/general-skills/ping-cmd/README.md) | Easy | 🚧 Draft |
 
 ## 🧩 Template Writeup

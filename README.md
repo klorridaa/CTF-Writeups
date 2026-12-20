@@ -59,6 +59,7 @@ CTF-Writeups/
 | --- | --- | --- | --- | --- | --- |
 | CyLab Academy | picoMini by CMU-Africa | Forensics | [Riddle Registry](CyLab-Academy/picoMini-by-CMU-Africa/forensics/riddle-registry/README.md) | Easy | ✅ Solved |
 | picoCTF | 2026 | Web Exploitation | [No FA](picoCTF/2026/web-exploitation/no-fa/README.md) | Medium | ✅ Solved |
+| picoCTF | 2026 | Forensics | [Forensics Git 1](picoCTF/2026/forensics/git-1/README.md) | Medium | ✅ Solved |
 | picoCTF | 2026 | Forensics | [Forensics Git 0](picoCTF/2026/forensics/git-0/README.md) | Medium | ✅ Solved |
 | picoCTF | 2026 | Forensics | [DISKO 4](picoCTF/2026/forensics/disko-4/README.md) | Medium | ✅ Solved |
 | picoCTF | 2026 | Reverse Engineering | [Autorev 1](picoCTF/2026/reverse-engineering/autorev-1/README.md) | Medium | ✅ Solved |

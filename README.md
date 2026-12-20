@@ -71,6 +71,10 @@ CTF-Writeups/
 | picoCTF | 2025 | General Skills | [FANTASY CTF](picoCTF/2025/general-skills/fantasy-ctf/README.md) | Easy | ✅ Solved |
 | picoCTF | 2024 | Forensics | [Verify](picoCTF/2024/forensics/verify/README.md) | Easy | ✅ Solved |
 | picoCTF | 2024 | Forensics | [Scan Surprise](picoCTF/2024/forensics/scan-surprise/README.md) | Easy | ✅ Solved |
+| picoCTF | 2024 | Forensics | [CanYouSee](picoCTF/2024/forensics/canyousee/README.md) | Easy | ✅ Solved |
+| picoCTF | 2024 | General Skills | [Collaborative Development](picoCTF/2024/general-skills/collaborative-development/README.md) | Easy | ✅ Solved |
+| picoCTF | 2024 | General Skills | [binhexa](picoCTF/2024/general-skills/binhexa/README.md) | Easy | ✅ Solved |
+| picoCTF | 2024 | Web Exploitation | [Bookmarklet](picoCTF/2024/web-exploitation/bookmarklet/README.md) | Easy | ✅ Solved |
 | picoCTF | 2026 | General Skills | [ping-cmd](picoCTF/2026/general-skills/ping-cmd/README.md) | Easy | 🚧 Draft |
 
 ## 🧩 Template Writeup

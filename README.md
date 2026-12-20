@@ -57,6 +57,7 @@ CTF-Writeups/
 
 | Platform | Event / Tahun | Kategori | Challenge | Kesulitan | Status |
 | --- | --- | --- | --- | --- | --- |
+| CyLab Academy | picoMini by CMU-Africa | Forensics | [Riddle Registry](CyLab-Academy/picoMini-by-CMU-Africa/forensics/riddle-registry/README.md) | Easy | ✅ Solved |
 | picoCTF | 2026 | General Skills | [ping-cmd](picoCTF/2026/general-skills/ping-cmd/README.md) | Easy | 🚧 Draft |
 
 ## 🧩 Template Writeup
